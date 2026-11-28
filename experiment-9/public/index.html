@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Experiment 9 practical: user authentication with Express, MongoDB, and JWT.">
+    <title>Experiment 9 | Secure Access</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/" aria-label="Experiment 9 home"><span class="brand-mark">9</span> WEB DESIGNING LAB</a>
+        <span class="top-note">NODE.JS · EXPRESS · MONGODB</span>
+    </header>
+
+    <main class="layout">
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow"><span class="live-dot"></span> EXPERIMENT 09 / AUTHENTICATION</p>
+            <h1 id="page-title">Your account,<br><em>securely yours.</em></h1>
+            <p class="intro-copy">Create an account, sign in, and see how a protected route checks your identity. Passwords are hashed before they reach the database.</p>
+            <div class="security-note">
+                <span class="lock-icon" aria-hidden="true">⌑</span>
+                <div><strong>Private by design</strong><span>The signed session token lives in an HttpOnly cookie, not browser storage.</span></div>
+            </div>
+            <div class="steps" aria-label="Authentication flow">
+                <span><b>01</b> Create account</span><span><b>02</b> Verify identity</span><span><b>03</b> End session</span>
+            </div>
+        </section>
+
+        <section class="panel" aria-labelledby="panel-title">
+            <div class="panel-head">
+                <div><p class="eyebrow">MEMBER ACCESS</p><h2 id="panel-title">Welcome back</h2></div>
+                <span class="status-pill"><i></i><span id="connection-status">Checking</span></span>
+            </div>
+
+            <div id="auth-view">
+                <div class="tabs" role="tablist" aria-label="Account action">
+                    <button class="tab active" id="login-tab" type="button" role="tab" aria-selected="true" aria-controls="auth-form" data-mode="login">Log in</button>
+                    <button class="tab" id="register-tab" type="button" role="tab" aria-selected="false" aria-controls="auth-form" data-mode="register">Create account</button>
+                </div>
+                <p id="form-hint" class="form-hint">Use your email and password to continue.</p>
+
+                <form id="auth-form" novalidate>
+                    <label id="name-field" class="field hidden" for="name">
+                        <span>Your name</span><input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60" placeholder="Rudra Garg">
+                    </label>
+                    <label class="field" for="email">
+                        <span>Email address</span><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+                    </label>
+                    <label class="field" for="password">
+                        <span>Password</span><input id="password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="72" placeholder="At least 8 characters" required>
+                    </label>
+                    <p class="password-help">Use at least 8 characters. Your password is never displayed or stored in plain text.</p>
+                    <button class="submit-button" type="submit"><span id="submit-label">Log in</span><span aria-hidden="true">↗</span></button>
+                </form>
+                <p id="message" class="message" role="status" aria-live="polite"></p>
+            </div>
+
+            <section id="account-view" class="account-view hidden" aria-live="polite">
+                <div class="account-icon" aria-hidden="true" id="avatar">U</div>
+                <p class="eyebrow">IDENTITY VERIFIED</p>
+                <h3 id="account-name">You are signed in</h3>
+                <p id="account-email" class="account-email"></p>
+                <div class="session-card"><span class="live-dot"></span><div><strong>Protected session active</strong><small>Your JWT cookie is sent automatically to protected routes.</small></div></div>
+                <button id="logout-button" class="logout-button" type="button">Log out <span aria-hidden="true">↗</span></button>
+                <p id="account-message" class="message" role="status" aria-live="polite"></p>
+            </section>
+            <footer class="panel-foot"><span>Passwords use bcrypt hashing</span><span>JWT expires in 1 hour</span></footer>
+        </section>
+    </main>
+
+    <footer class="page-foot"><span>WEB DESIGNING LAB / EXPERIMENT 09</span><span>Secure login · Logout · Protected route</span></footer>
+</body>
+</html>
