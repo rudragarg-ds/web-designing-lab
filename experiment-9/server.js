@@ -27,7 +27,16 @@ const userSchema = new mongoose.Schema(
 const User = mongoose.model("User", userSchema);
 
 app.disable("x-powered-by");
-app.use(helmet());
+app.use(
+    helmet({
+        contentSecurityPolicy: {
+            directives: {
+                "upgrade-insecure-requests":
+                    process.env.NODE_ENV === "production" ? [] : null
+            }
+        }
+    })
+);
 app.use(express.json({ limit: "10kb" }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, "public")));
