@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Experiment 10: a static website prepared for deployment on Netlify.">
+    <title>Cloud Launch — Experiment 10</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="./"><span class="mark">10</span> WEB DESIGNING LAB</a>
+        <span class="header-label">CLOUD DEPLOYMENT</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow"><span class="dot"></span> EXPERIMENT 10 / DEPLOYMENT</p>
+            <h1>From local files<br>to <em>the open web.</em></h1>
+            <p class="intro">This static page is ready for Netlify. The companion Express dashboard runs as a dynamic app on Heroku.</p>
+            <a class="button" href="https://github.com/rudragarg-ds/web-designing-lab/tree/main/experiment-10" target="_blank" rel="noreferrer">View project files <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="deployments" aria-label="Deployment targets">
+            <article class="deploy-card static-card">
+                <div class="card-top"><span class="number">01</span><span class="tag">STATIC HOSTING</span></div>
+                <div class="icon" aria-hidden="true">↗</div>
+                <h2>Netlify</h2>
+                <p>HTML and CSS are published from the <code>netlify-site</code> folder. No build step or server is needed.</p>
+                <div class="card-foot"><span class="status-dot"></span><span>Ready to deploy</span></div>
+            </article>
+            <article class="deploy-card dynamic-card">
+                <div class="card-top"><span class="number">02</span><span class="tag">DYNAMIC HOSTING</span></div>
+                <div class="icon server-icon" aria-hidden="true"><span></span><span></span><span></span></div>
+                <h2>Heroku</h2>
+                <p>The Node.js and Express dashboard responds with live server time, uptime, and request data.</p>
+                <div class="card-foot"><span class="status-dot"></span><span>App source included</span></div>
+            </article>
+        </section>
+
+        <section class="workflow">
+            <p class="eyebrow">THE DEPLOYMENT FLOW</p>
+            <div class="steps">
+                <div><span>01</span><strong>Prepare</strong><small>Separate static and server files</small></div>
+                <div><span>02</span><strong>Publish</strong><small>Connect the folders to hosting</small></div>
+                <div><span>03</span><strong>Verify</strong><small>Open each live URL and check it</small></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><span>WEB DESIGNING LAB / EXPERIMENT 10</span><span>Static on Netlify · Dynamic on Heroku</span></footer>
+</body>
+</html>
