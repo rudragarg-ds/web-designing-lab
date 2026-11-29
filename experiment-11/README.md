@@ -1,13 +1,9 @@
 # Experiment 11 — Website Performance Optimization
 
-# Experiment 11 — Website Performance Optimization
-
-## Experiment description
+## Description
 
 Optimize an existing website by implementing caching, minification of CSS/JS, and lazy loading of images.
 
-## Aim
-Improve a website with browser caching, minified CSS and JavaScript, and lazy-loaded images.
 
 ## Project structure
 experiment-11/
