@@ -1,6 +1,6 @@
 # Experiment 12 — MERN Application on AWS
 
-## Aim
+## Description
 Deploy a full-stack MERN (MongoDB, Express, React, Node.js) application on a cloud platform like AWS or Heroku.
 
 ## Project structure
