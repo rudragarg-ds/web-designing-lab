@@ -23,4 +23,4 @@ Experiments 1–7 are static or browser-based pages. Experiments 8–12 include 
 
 ## Live pages
 
-The static GitHub Pages experiments are linked from the table. Older links to Experiments 1–9 are redirected to the new zero-padded folder names.
+The static GitHub Pages experiments are linked from the table. Legacy GitHub Pages URLs for Experiments 1–9 redirect to their zero-padded live-page paths. For source browsing, use the new folder names shown in this table.
