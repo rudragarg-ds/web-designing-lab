@@ -1,7 +1,7 @@
 # Experiment 12 — MERN Application on AWS
 
 ## Aim
-Build and prepare a full-stack MERN book collection application for deployment as an AWS App Runner web service connected to MongoDB Atlas.
+Deploy a full-stack MERN (MongoDB, Express, React, Node.js) application on a cloud platform like AWS or Heroku.
 
 ## Project structure
 experiment-12/
