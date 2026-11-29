@@ -1,5 +1,11 @@
 # Experiment 8: Book Collection REST API
 
+# Experiment 8: Book Collection REST API
+
+## Experiment description
+
+Build a simple RESTful API using Node.js and Express.js for managing a book collection (CRUD operations).
+
 A small book catalogue built with **Node.js**, **Express**, and a browser interface. The page at the root lets you add, view, edit, search, and remove books. Each action uses the REST API and saves the collection in `data/books.json`.
 
 ## Requirements
