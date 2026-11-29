@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Live Node.js and Express deployment dashboard for Experiment 10.">
+    <title>Live Server — Experiment 10</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/">WEB DESIGNING LAB <span>· EXPERIMENT 10</span></a>
+        <span class="host-label"><i></i> HEROKU / NODE.JS</span>
+    </header>
+    <main>
+        <section class="intro">
+            <p class="eyebrow">DYNAMIC WEBSITE / LIVE SERVER DATA</p>
+            <h1>A live view<br>of <em>the server.</em></h1>
+            <p class="lead">This page is served by Express. Its status cards update from a real API route on the running Node.js server.</p>
+        </section>
+        <section class="dashboard" aria-label="Server status dashboard">
+            <div class="dashboard-head">
+                <div><p class="eyebrow">DEPLOYMENT MONITOR</p><h2>Server status</h2></div>
+                <span class="state" id="status"><i></i> Connecting</span>
+            </div>
+            <div class="metrics">
+                <article><span class="metric-label">SERVER TIME</span><strong id="server-time">Waiting for server</strong><small>Reported by the Express API</small></article>
+                <article><span class="metric-label">UPTIME</span><strong id="uptime">—</strong><small>Time since this process started</small></article>
+                <article><span class="metric-label">STATUS REQUESTS</span><strong id="requests">—</strong><small>Requests received by this process</small></article>
+            </div>
+            <div class="dashboard-foot">
+                <span id="runtime">Node.js runtime · waiting</span>
+                <button id="refresh" type="button">Refresh status <span aria-hidden="true">↻</span></button>
+            </div>
+            <p class="note" id="note" role="status" aria-live="polite"></p>
+        </section>
+        <p class="caption">The values above come from <code>GET /api/status</code> and are refreshed automatically every 15 seconds.</p>
+    </main>
+    <footer><span>EXPERIMENT 10 / CLOUD DEPLOYMENT</span><span>Express API · Live response</span></footer>
+</body>
+</html>
