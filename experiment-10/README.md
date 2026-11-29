@@ -1,6 +1,6 @@
 # Experiment 10 — Cloud Deployment
 
-**Aim:** Deploy a static website on Netlify and a dynamic Node.js website on Heroku.
+**Aim:** Deploy a static website on Netlify and a dynamic website on Heroku or AWS.
 
 ## Project structure
 
