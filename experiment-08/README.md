@@ -1,8 +1,6 @@
 # Experiment 8: Book Collection REST API
 
-# Experiment 8: Book Collection REST API
-
-## Experiment description
+## Description
 
 Build a simple RESTful API using Node.js and Express.js for managing a book collection (CRUD operations).
 
