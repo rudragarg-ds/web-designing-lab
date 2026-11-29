@@ -1,7 +1,7 @@
 # Experiment 11 — Website Performance Optimization
 
 ## Aim
-Improve a small existing-style website with browser caching, minified CSS and JavaScript, and lazy-loaded images.
+Improve a website with browser caching, minified CSS and JavaScript, and lazy-loaded images.
 
 ## Project structure
 experiment-11/
@@ -23,7 +23,7 @@ Install Node.js 20.19 or newer. A current Node.js LTS release is recommended.
 4. For service-worker caching, use localhost in a normal browser tab. Service workers do not work when the page is opened directly as a file.
 
 ## Build the optimized site
-Run npm run build. Vite creates a dist folder containing minified and fingerprinted CSS and JavaScript files. The Netlify configuration applies long-lived caching to fingerprinted assets, revalidates the HTML and service worker, and the service worker caches the site shell and images in the browser.
+Run npm run build. Vite creates a dist folder containing minified and fingerprinted CSS and JavaScript files. The Netlify configuration applies long-lived caching to fingerprinted assets and revalidates the HTML and service worker. The service worker caches the page shell and images in the browser.
 
 ## What to observe
 - Images below the first visible section use native lazy loading.
