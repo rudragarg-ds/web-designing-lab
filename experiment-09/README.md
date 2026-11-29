@@ -1,8 +1,6 @@
 # Experiment 9: User Authentication with JWT
 
-# Experiment 9: User Authentication with JWT
-
-## Experiment description
+## Description
 
 Implement user authentication in a web app using Node.js, Express.js, MongoDB, and JWT for secure login/logout functionality.
 
