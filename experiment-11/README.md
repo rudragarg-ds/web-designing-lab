@@ -4,7 +4,6 @@
 
 Optimize an existing website by implementing caching, minification of CSS/JS, and lazy loading of images.
 
-
 ## Project structure
 experiment-11/
 - index.html
